@@ -5,9 +5,10 @@ import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const navLinks = [
-  { label: "About", path: "/about" },
-  { label: "Pricing", path: "/pricing" },
-  { label: "Contact", path: "/contact" },
+
+    { label: "Faq", path: "/faq" },
+    { label: "How It Works", path: "/howitworks" },
+    { label: "Contact Us", path: "/contactus" },
 ];
 
 const Navbar = () => {
@@ -19,10 +20,10 @@ const Navbar = () => {
       <div className="max-w-6xl mx-auto px-6 h-18 flex items-center justify-between py-4">
         <Link to="/" className="flex items-center gap-3 group">
           <div className="w-9 h-9 rounded-xl bg-primary flex items-center justify-center shadow-lg shadow-primary/20 group-hover:shadow-primary/30 transition-shadow">
-            <span className="text-primary-foreground font-bold text-sm">S</span>
+            <span className="text-primary-foreground font-bold text-sm">G</span>
           </div>
           <span className="font-bold text-lg tracking-tight text-foreground" style={{ fontFamily: 'Inter, sans-serif' }}>
-            STRATEGY LAB
+            Growth Clarity Labs
           </span>
         </Link>
 

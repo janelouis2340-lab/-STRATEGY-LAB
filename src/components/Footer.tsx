@@ -3,12 +3,11 @@ import { Mail, MapPin, ArrowUpRight } from "lucide-react";
 
 const footerLinks = {
   company: [
-    { label: "About", path: "/about" },
-    { label: "Pricing", path: "/pricing" },
-    { label: "Contact", path: "/contact" },
+    { label: "Faq", path: "/faq" },
+    { label: "How it Works", path: "/howitworks" },
   ],
   legal: [
-    { label: "Terms of Service", path: "/terms" },
+    { label: "Contact Us", path: "/contact" },
   ],
   actions: [
     { label: "Apply for Review", path: "/apply" },
@@ -24,15 +23,14 @@ const Footer = () => {
           <div className="md:col-span-1">
             <div className="flex items-center gap-3 mb-4">
               <div className="w-9 h-9 rounded-xl bg-primary flex items-center justify-center">
-                <span className="text-primary-foreground font-bold text-sm">S</span>
+                <span className="text-primary-foreground font-bold text-sm">G</span>
               </div>
               <span className="font-bold text-lg tracking-tight" style={{ fontFamily: 'Inter, sans-serif' }}>
-                STRATEGY LAB
+                Growth Clarity Labs
               </span>
             </div>
             <p className="text-sm text-hero-muted leading-relaxed">
-              Focused diagnostic sessions to help businesses identify what's holding them back and unlock growth.
-            </p>
+          We diagnose structural inefficiencies and design systems that improve revenue predictability. </p>
           </div>
 
           {/* Company */}
@@ -51,7 +49,7 @@ const Footer = () => {
 
           {/* Legal */}
           <div>
-            <h4 className="text-xs font-semibold tracking-widest uppercase text-hero-muted mb-4" style={{ fontFamily: 'Inter, sans-serif' }}>Legal</h4>
+            <h4 className="text-xs font-semibold tracking-widest uppercase text-hero-muted mb-4" style={{ fontFamily: 'Inter, sans-serif' }}>Contact</h4>
             <ul className="space-y-3">
               {footerLinks.legal.map((link) => (
                 <li key={link.path}>

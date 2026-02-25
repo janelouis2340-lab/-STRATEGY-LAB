@@ -94,12 +94,12 @@ const Index = () => {
 
             <motion.h1
               initial="hidden" animate="visible" variants={fadeUp} custom={1}
-              className="text-5xl md:text-7xl lg:text-8xl font-bold text-foreground leading-[1.1] mb-8 max-w-6xl mx-auto"
+              className="text-3xl md:text-4xl lg:text-6xl font-bold text-foreground leading-[1.1] mb-8 max-w-6xl mx-auto"
             >
-              Transform Your Business{" "}
+              Do you think your business is loosing a lot of money {" "}
               <span className="relative">
                 <span className="relative z-10 bg-gradient-to-r from-gold to-amber-500 bg-clip-text text-transparent">
-                  Potential
+                  and should be doing a lot better 
                 </span>
                 <motion.div 
                   className="absolute -bottom-2 left-0 w-full h-3 bg-gold/20 rounded-full"
@@ -108,15 +108,15 @@ const Index = () => {
                   transition={{ delay: 1, duration: 0.8 }}
                 />
               </span>
-              {" "}Into Reality
+              {" "}but don't know how ?
             </motion.h1>
 
             <motion.p
               initial="hidden" animate="visible" variants={fadeUp} custom={2}
-              className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto mb-12 leading-relaxed"
+              className="text-4 md:text-xl text-muted-foreground max-w-3xl mx-auto mb-12 leading-relaxed"
             >
-              Exclusive diagnostic sessions for established businesses ready to break through growth ceilings. 
-              <span className="block mt-2 text-foreground/80">No fluff. Just clarity.</span>
+             We help revenue-generating businesses in Lagos identify growth leaks, fix structural gaps, and build trackable execution systems that makes them more money.
+    
             </motion.p>
 
             <motion.div initial="hidden" animate="visible" variants={fadeUp} custom={3} className="flex flex-col sm:flex-row items-center justify-center gap-6">
@@ -129,12 +129,8 @@ const Index = () => {
                   </span>
                 </Button>
               </Link>
-              <Link to="/pricing">
-                <Button size="lg" variant="outline" className="px-8 h-14 text-base font-semibold border-2 hover:bg-foreground/5">
-                  View Pricing
-                </Button>
-              </Link>
             </motion.div>
+                      <span className="text-2 block mt-2 text-foreground/80">Not every application is accepted</span>
 
             <motion.div 
               initial="hidden" animate="visible" variants={fadeUp} custom={4} 
@@ -146,9 +142,7 @@ const Index = () => {
               <span className="flex items-center gap-2">
                 <Check className="w-4 h-4 text-success" /> 100% confidential
               </span>
-              <span className="flex items-center gap-2">
-                <Check className="w-4 h-4 text-success" /> Money-back guarantee
-              </span>
+        
             </motion.div>
           </motion.div>
         </div>
@@ -202,9 +196,9 @@ const Index = () => {
             className="text-center mb-16"
           >
             <span className="label-tag mb-4 inline-block">The Program</span>
-            <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">What to Expect</h2>
+            <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">Who Are We Targeting</h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              A comprehensive analysis designed to uncover opportunities you might have missed
+              Built for Operational businesses in Lagos
             </p>
           </motion.div>
 
@@ -224,14 +218,14 @@ const Index = () => {
                     <div className="w-12 h-12 rounded-xl bg-success/10 flex items-center justify-center">
                       <Rocket className="w-6 h-6 text-success" />
                     </div>
-                    <h3 className="text-2xl font-bold text-foreground">What You Get</h3>
+                    <h3 className="text-2xl font-bold text-foreground">This Is For You If:</h3>
                   </div>
                   <ul className="space-y-5">
-                    <CheckItem text="Comprehensive business audit across 12 key metrics" />
-                    <CheckItem text="Identify hidden growth blockers and bottlenecks" />
-                    <CheckItem text="Actionable feedback from industry experts" />
-                    <CheckItem text="Custom growth strategy framework" />
-                    <CheckItem text="Priority access to follow-up resources" />
+                    <CheckItem text="Your business is already generating revenue" />
+                    <CheckItem text="Your website or digital presence isn't converting properly" />
+                    <CheckItem text="You have run business ads before but couldn't track results clearly" />
+                    <CheckItem text="Business growth is dropping" />
+                    <CheckItem text="You are seeking to build a revenue generating , digital structure for your business." />
                   </ul>
                 </div>
               </div>
@@ -252,14 +246,12 @@ const Index = () => {
                     <div className="w-12 h-12 rounded-xl bg-destructive/10 flex items-center justify-center">
                       <Shield className="w-6 h-6 text-destructive" />
                     </div>
-                    <h3 className="text-2xl font-bold text-foreground">What This Is Not</h3>
+                    <h3 className="text-2xl font-bold text-foreground">This Is Not For:</h3>
                   </div>
                   <ul className="space-y-5">
-                    <CheckMutedItem text="Not a free consultation session" />
-                    <CheckMutedItem text="Not instant magic solutions" />
-                    <CrossItem text="Not for hobby or side projects" />
-                    <CrossItem text="Not generic templated advice" />
-                    <CrossItem text="Not a sales pitch for other services" />
+                    <CrossItem text="Non-operational businesses" />
+                    <CrossItem text="Non-committal idea exploration" />
+
                   </ul>
                 </div>
               </div>
@@ -268,339 +260,329 @@ const Index = () => {
         </div>
       </section>
 
-      {/* Enhanced Is This For You */}
-      <section className="py-28 bg-card relative">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_hsl(168_50%_20%_/_0.1),_transparent_70%)]" />
-        <div className="relative max-w-7xl mx-auto px-6">
-          <motion.div 
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-            className="text-center mb-16"
-          >
-            <span className="label-tag mb-4 inline-block">Qualification</span>
-            <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">Is This For You?</h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              We work with serious founders ready to scale. Here's who we're looking for:
-            </p>
-          </motion.div>
 
-          <div className="grid lg:grid-cols-2 gap-8">
-            <motion.div
-              variants={scaleIn}
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true }}
-              whileHover={{ y: -5 }}
-              className="premium-card border-success/20 hover:border-success/40 transition-all duration-300"
-            >
-              <div className="flex items-center gap-3 mb-8">
-                <div className="w-12 h-12 rounded-xl bg-success/10 flex items-center justify-center">
-                  <Award className="w-6 h-6 text-success" />
-                </div>
-                <h3 className="text-2xl font-bold text-success">Perfect Fit</h3>
-              </div>
-              <ul className="space-y-5">
-                <CheckItem text="Established businesses with $500k+ revenue" />
-                <CheckItem text="Founders seeking strategic clarity and direction" />
-                <CheckItem text="Already investing in marketing and growth" />
-                <CheckItem text="Ready to implement within 30 days" />
-                <CheckItem text="Open to honest, direct feedback" />
-              </ul>
-            </motion.div>
+{/* Enhanced Is This For You - Centered */}
+<section className="py-28 bg-card relative overflow-hidden">
+  {/* Enhanced background effects - colors preserved */}
+  <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_hsl(168_50%_20%_/_0.1),_transparent_70%)]" />
+  <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_left,_hsl(168_50%_20%_/_0.05),_transparent_50%)]" />
+  
+  {/* Subtle pattern overlay */}
+  <div className="absolute inset-0 opacity-20">
+    <div className="absolute inset-0 bg-[linear-gradient(to_right,_hsl(168_50%_20%_/_0.03)_1px,_transparent_1px),linear-gradient(to_bottom,_hsl(168_50%_20%_/_0.03)_1px,_transparent_1px)] bg-[size:4rem_4rem]" />
+  </div>
 
-            <motion.div
-              variants={scaleIn}
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true }}
-              custom={1}
-              whileHover={{ y: -5 }}
-              className="premium-card border-destructive/20 hover:border-destructive/40 transition-all duration-300"
-            >
-              <div className="flex items-center gap-3 mb-8">
-                <div className="w-12 h-12 rounded-xl bg-destructive/10 flex items-center justify-center">
-                  <Shield className="w-6 h-6 text-destructive" />
-                </div>
-                <h3 className="text-2xl font-bold text-destructive">Not a Fit</h3>
-              </div>
-              <ul className="space-y-5">
-                <CrossItem text="Exploring business ideas casually" />
-                <CrossItem text="Seeking free advice without commitment" />
-                <CrossItem text="Not ready to execute or take action" />
-                <CrossItem text="Pre-revenue or early-stage startups" />
-                <CrossItem text="Looking for quick fixes or shortcuts" />
-              </ul>
-            </motion.div>
-          </div>
+  <div className="relative max-w-7xl mx-auto px-6">
+    <motion.div 
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true }}
+      className="text-center mb-16"
+    >
+      <motion.span 
+        initial={{ opacity: 0, y: 20 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.6 }}
+        className="label-tag mb-4 inline-block"
+      >
+        SPEAKING DIRECTLY TO POTENTIAL CLIENTS
+      </motion.span>
+      
+      <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
+        The growth problem for the average Lagos SME is{' '}
+        <span className="relative">
+          <span className="relative z-10">Structural.</span>
+          <span className="absolute bottom-2 left-0 w-full h-3 bg-primary/10 -z-10 rounded-full" />
+        </span>
+      </h2>
+      
+      <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+        You probably don't have a revenue problem. You likely have a structure problem{' '}
+        <span className="text-foreground font-medium">and we will help you fix it.</span>
+      </p>
+    </motion.div>
 
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="mt-12 text-center"
-          >
-            <p className="text-muted-foreground mb-4">Not sure if you qualify?</p>
-            <Link to="/apply">
-              <Button variant="link" className="text-primary gap-2">
-                Take our 2-minute assessment <ChevronRight className="w-4 h-4" />
-              </Button>
-            </Link>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* Enhanced Process Timeline */}
-      <section className="py-28 bg-background relative overflow-hidden">
-        <div className="absolute top-0 left-0 w-full h-40 bg-gradient-to-b from-card to-transparent" />
-        <div className="relative max-w-7xl mx-auto px-6">
-          <motion.div 
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-            className="text-center mb-20"
-          >
-            <span className="label-tag mb-4 inline-block">Process</span>
-            <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">Your Journey to Clarity</h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              A straightforward process designed to deliver maximum value in minimum time
-            </p>
-          </motion.div>
-
-          <div className="relative">
-            {/* Connecting Line */}
-            <div className="absolute top-24 left-0 w-full h-0.5 bg-gradient-to-r from-transparent via-primary/20 to-transparent hidden lg:block" />
-
-            <div className="grid lg:grid-cols-4 gap-8">
-              {steps.map((step, index) => (
-                <motion.div
-                  key={step.num}
-                  initial={{ opacity: 0, y: 30 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ delay: index * 0.15 }}
-                  whileHover={{ y: -5 }}
-                  className="relative group"
-                >
-                  <div className="premium-card text-center pt-12 pb-8">
-                    {/* Step Number */}
-                    <div className="absolute -top-5 left-1/2 transform -translate-x-1/2">
-                      <div className={`w-10 h-10 rounded-full bg-gradient-to-r ${step.gradient} flex items-center justify-center text-white font-bold text-sm shadow-lg`}>
-                        {step.num}
-                      </div>
-                    </div>
-
-                    {/* Icon */}
-                    <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary/10 to-primary/5 flex items-center justify-center mx-auto mb-5 group-hover:scale-110 transition-transform">
-                      <step.icon className={`w-7 h-7 text-primary`} />
-                    </div>
-
-                    {/* Content */}
-                    <h3 className="text-lg font-bold text-foreground mb-2">{step.title}</h3>
-                    <p className="text-sm text-muted-foreground leading-relaxed">{step.desc}</p>
-
-                    {/* Duration Badge */}
-                    {step.num === 3 && (
-                      <span className="absolute top-4 right-4 text-xs font-medium px-2 py-1 rounded-full bg-primary/10 text-primary">
-                        30-45 min
-                      </span>
-                    )}
-                  </div>
-                </motion.div>
-              ))}
+    <div className="max-w-3xl mx-auto">
+      <motion.div
+        variants={scaleIn}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true }}
+        whileHover={{ y: -5 }}
+        className="premium-card transition-all duration-300 hover:shadow-xl hover:shadow-primary/5 relative overflow-hidden group"
+      >
+        {/* Subtle shine effect on hover */}
+        <div className="absolute inset-0 bg-gradient-to-r from-transparent via-primary/5 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
+        
+        <div className="relative z-10">
+          {/* Centered header */}
+          <div className="flex flex-col items-center text-center gap-3 mb-8">
+            <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+              <Award className="w-6 h-6 text-primary" />
             </div>
+            <h3 className="text-2xl font-bold">
+              Common issues we encounter:
+            </h3>
           </div>
+
+          {/* Centered list */}
+          <ul className="space-y-5 max-w-md mx-auto">
+            <CheckItem text="Poor trackable sales funnel" />
+            <CheckItem text="No proper online ordering system" />
+            <CheckItem text="Poor customer follow-up system" />
+            <CheckItem text="Money spent on ads without tracking" />
+            <CheckItem text="Website that doesn't convert" />
+            <CheckItem text="No structured growth strategy" />
+          </ul>
+
+          {/* Centered progress indicator */}
+          <motion.div 
+            initial={{ opacity: 0 }}
+            whileInView={{ opacity: 1 }}
+            transition={{ delay: 0.5 }}
+            className="mt-8 pt-6 border-t border-primary/10 max-w-md mx-auto"
+          >
+            <div className="flex items-center justify-between text-sm">
+              <span className="text-muted-foreground">Structural gaps identified:</span>
+              <span className="text-foreground font-semibold">6 common patterns</span>
+            </div>
+            <div className="w-full h-1 bg-primary/5 rounded-full mt-2 overflow-hidden">
+              <motion.div 
+                initial={{ width: 0 }}
+                whileInView={{ width: "100%" }}
+                transition={{ duration: 1, delay: 0.8 }}
+                className="h-full bg-primary/30 rounded-full"
+              />
+            </div>
+          </motion.div>
         </div>
-      </section>
+      </motion.div>
+    </div>
+
+    <motion.div
+      initial={{ opacity: 0, y: 20 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ delay: 0.3 }}
+      className="mt-12 text-center relative"
+    >
+      {/* Decorative element */}
+      <div className="absolute left-1/2 -translate-x-1/2 -top-6 text-6xl text-primary/5 font-serif">"</div>
+      
+      <p className="text-muted-foreground relative max-w-2xl mx-auto">
+        You probably don't have a revenue problem. You likely have a structure problem{' '}
+        <span className="relative inline-block">
+          <span className="relative z-10 text-foreground font-semibold">and we will help you fix it.</span>
+          <span className="absolute bottom-1 left-0 w-full h-2 bg-primary/10 -z-10 rounded-full" />
+        </span>
+      </p>
+    </motion.div>
+  </div>
+</section>
+
+{/* Keep your existing CheckItem component - it wasn't shown in original but assuming it exists */}
+ {/* Enhanced Process Timeline */}
+<section className="py-28 bg-background relative overflow-hidden">
+  <div className="absolute top-0 left-0 w-full h-40 bg-gradient-to-b from-card to-transparent" />
+  <div className="relative max-w-7xl mx-auto px-6">
+    <motion.div 
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true }}
+      className="text-center mb-20"
+    >
+      <span className="label-tag mb-4 inline-block">How it works</span>
+      <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
+        How it works
+      </h2>
+    </motion.div>
+
+    <div className="relative">
+      {/* Connecting Line */}
+      <div className="absolute top-24 left-0 w-full h-0.5 bg-gradient-to-r from-transparent via-primary/20 to-transparent hidden lg:block" />
+
+      <div className="grid lg:grid-cols-4 gap-8">
+        
+        {/* Step 1 */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ delay: 0.1 }}
+          whileHover={{ y: -5 }}
+          className="relative group"
+        >
+          <div className="premium-card text-center pt-12 pb-8">
+            <div className="absolute -top-5 left-1/2 transform -translate-x-1/2">
+              <div className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-primary/70 flex items-center justify-center text-white font-bold text-sm shadow-lg">
+                1️⃣
+              </div>
+            </div>
+
+            <h3 className="text-lg font-bold text-foreground mb-2">
+              Apply for review
+            </h3>
+            <p className="text-sm text-muted-foreground leading-relaxed">
+              Fill out a short form about your business.
+            </p>
+          </div>
+        </motion.div>
+
+        {/* Step 2 */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ delay: 0.2 }}
+          whileHover={{ y: -5 }}
+          className="relative group"
+        >
+          <div className="premium-card text-center pt-12 pb-8">
+            <div className="absolute -top-5 left-1/2 transform -translate-x-1/2">
+              <div className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-primary/70 flex items-center justify-center text-white font-bold text-sm shadow-lg">
+                2️⃣
+              </div>
+            </div>
+
+            <h3 className="text-lg font-bold text-foreground mb-2">
+              Internal review
+            </h3>
+            <p className="text-sm text-muted-foreground leading-relaxed">
+              We will assess if your business is a good fit for us.
+            </p>
+          </div>
+        </motion.div>
+
+        {/* Step 3 */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ delay: 0.3 }}
+          whileHover={{ y: -5 }}
+          className="relative group"
+        >
+          <div className="premium-card text-center pt-12 pb-8">
+            <div className="absolute -top-5 left-1/2 transform -translate-x-1/2">
+              <div className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-primary/70 flex items-center justify-center text-white font-bold text-sm shadow-lg">
+                3️⃣
+              </div>
+            </div>
+
+            <h3 className="text-lg font-bold text-foreground mb-2">
+              Book your session
+            </h3>
+            <p className="text-sm text-muted-foreground leading-relaxed">
+              If accepted, we send a scheduling link.
+            </p>
+
+            <span className="absolute top-4 right-4 text-xs font-medium px-2 py-1 rounded-full bg-primary/10 text-primary">
+              30-45 min
+            </span>
+          </div>
+        </motion.div>
+
+        {/* Step 4 */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ delay: 0.4 }}
+          whileHover={{ y: -5 }}
+          className="relative group"
+        >
+          <div className="premium-card text-center pt-12 pb-8">
+            <div className="absolute -top-5 left-1/2 transform -translate-x-1/2">
+              <div className="w-10 h-10 rounded-full bg-gradient-to-r from-primary to-primary/70 flex items-center justify-center text-white font-bold text-sm shadow-lg">
+                4️⃣
+              </div>
+            </div>
+
+            <h3 className="text-lg font-bold text-foreground mb-2">
+              Decide next steps after the call
+            </h3>
+            <p className="text-sm text-muted-foreground leading-relaxed">
+              If needed, we can discuss and design a structured implementation plan.
+            </p>
+          </div>
+        </motion.div>
+
+      </div>
+    </div>
+  </div>
+</section>
 
       {/* Enhanced Diagnostic Session */}
-      <section className="py-28 bg-card relative">
-        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_hsl(168_50%_20%_/_0.2),_transparent_60%)]" />
-        <div className="relative max-w-6xl mx-auto px-6">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
+<section className="py-28 bg-card relative">
+  <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_hsl(168_50%_20%_/_0.2),_transparent_60%)]" />
+  <div className="relative max-w-6xl mx-auto px-6">
+    <div className="grid lg:grid-cols-2 gap-12 items-center">
+      
+      <motion.div
+        initial={{ opacity: 0, x: -30 }}
+        whileInView={{ opacity: 1, x: 0 }}
+        viewport={{ once: true }}
+      >
+        <span className="label-tag mb-4 inline-block">What we are not</span>
+        <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
+          We Are Not a Marketing Agency
+        </h2>
+        <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
+          If you want clarity before spending more money, this is for you.
+        </p>
+
+        <div className="space-y-4">
+          {[
+            "We don’t run ads for you.",
+            "We don’t “manage social media.”"
+          ].map((item, i) => (
             <motion.div
-              initial={{ opacity: 0, x: -30 }}
+              key={item}
+              initial={{ opacity: 0, x: -20 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
+              transition={{ delay: i * 0.1 }}
+              className="flex items-center gap-3 p-3 rounded-lg hover:bg-background/50 transition-colors"
             >
-              <span className="label-tag mb-4 inline-block">Deep Dive Analysis</span>
-              <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-                The Diagnostic Session
-              </h2>
-              <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
-                A comprehensive 45-minute strategic deep dive where we analyze your business 
-                from every angle and identify opportunities for immediate improvement.
-              </p>
-
-              <div className="space-y-4">
-                {[
-                  "Identify customer acquisition gaps and opportunities",
-                  "Uncover operational inefficiencies affecting growth",
-                  "Analyze competitive positioning and market fit",
-                  "Review key metrics and performance indicators",
-                  "Create actionable roadmap for next 90 days"
-                ].map((item, i) => (
-                  <motion.div
-                    key={item}
-                    initial={{ opacity: 0, x: -20 }}
-                    whileInView={{ opacity: 1, x: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ delay: i * 0.1 }}
-                    className="flex items-center gap-3 p-3 rounded-lg hover:bg-background/50 transition-colors"
-                  >
-                    <div className="w-6 h-6 rounded-full bg-success/20 flex items-center justify-center flex-shrink-0">
-                      <Check className="w-4 h-4 text-success" />
-                    </div>
-                    <span className="text-foreground">{item}</span>
-                  </motion.div>
-                ))}
+              <div className="w-6 h-6 rounded-full bg-destructive/20 flex items-center justify-center flex-shrink-0">
+                <Shield className="w-4 h-4 text-destructive" />
               </div>
+              <span className="text-foreground">{item}</span>
             </motion.div>
+          ))}
+        </div>
+      </motion.div>
 
-            <motion.div
-              initial={{ opacity: 0, x: 30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              className="relative"
-            >
-              <div className="premium-card p-8 relative overflow-hidden">
-                <div className="absolute top-0 right-0 w-64 h-64 bg-gold/5 rounded-full blur-3xl" />
-                
-                <div className="relative">
-                  <div className="flex items-center gap-3 mb-6">
-                    <div className="w-12 h-12 rounded-xl bg-gold/10 flex items-center justify-center">
-                      <Star className="w-6 h-6 text-gold" />
-                    </div>
-                    <h3 className="text-xl font-bold text-foreground">What You'll Discover</h3>
-                  </div>
-
-                  <ul className="space-y-6">
-                    {[
-                      "Hidden revenue leaks costing you thousands",
-                      "Competitive advantages you're not leveraging",
-                      "Customer acquisition channels with highest ROI",
-                      "Operational bottlenecks slowing your growth",
-                      "Key metrics you should be tracking"
-                    ].map((item, i) => (
-                      <motion.li
-                        key={item}
-                        initial={{ opacity: 0 }}
-                        whileInView={{ opacity: 1 }}
-                        viewport={{ once: true }}
-                        transition={{ delay: i * 0.1 }}
-                        className="flex items-start gap-3"
-                      >
-                        <span className="text-gold font-bold mt-1">•</span>
-                        <span className="text-foreground/80 text-sm">{item}</span>
-                      </motion.li>
-                    ))}
-                  </ul>
-
-                  <motion.div
-                    initial={{ scale: 0.95 }}
-                    whileInView={{ scale: 1 }}
-                    viewport={{ once: true }}
-                    className="mt-8 p-4 bg-background rounded-lg border border-border"
-                  >
-                    <p className="text-foreground italic text-center">
-                      "The diagnostic alone is worth more than the investment. 
-                      We identified 3 revenue opportunities we never saw."
-                    </p>
-                    <p className="text-sm text-muted-foreground text-center mt-2">
-                      — Sarah Chen, Founder of TechFlow
-                    </p>
-                  </motion.div>
-                </div>
+      <motion.div
+        initial={{ opacity: 0, x: 30 }}
+        whileInView={{ opacity: 1, x: 0 }}
+        viewport={{ once: true }}
+        className="relative"
+      >
+        <div className="premium-card p-8 relative overflow-hidden">
+          <div className="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl" />
+          
+          <div className="relative">
+            <div className="flex items-center gap-3 mb-6">
+              <div className="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center">
+                <Star className="w-6 h-6 text-primary" />
               </div>
-            </motion.div>
-          </div>
-        </div>
-      </section>
+              <h3 className="text-xl font-bold text-foreground">
+                What we do
+              </h3>
+            </div>
 
-      {/* Enhanced CTA */}
-      <section className="py-28 relative overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-primary via-primary/90 to-primary/80" />
-        
-        {/* Animated Background Elements */}
-        <div className="absolute inset-0">
-          <div className="absolute top-0 left-0 w-96 h-96 bg-white/10 rounded-full blur-3xl animate-pulse" />
-          <div className="absolute bottom-0 right-0 w-96 h-96 bg-white/10 rounded-full blur-3xl animate-pulse delay-1000" />
-        </div>
-
-        <div className="relative max-w-4xl mx-auto px-6 text-center">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-          >
-            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/20 text-white text-sm font-medium mb-8 border border-white/30">
-              <Sparkles className="w-4 h-4" />
-              Limited Spots Available
-              <Sparkles className="w-4 h-4" />
-            </span>
-
-            <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
-              Ready to Unlock Your{" "}
-              <span className="relative">
-                <span className="relative z-10">Potential?</span>
-                <motion.div 
-                  className="absolute -bottom-2 left-0 w-full h-3 bg-white/30 rounded-full"
-                  initial={{ scaleX: 0 }}
-                  whileInView={{ scaleX: 1 }}
-                  viewport={{ once: true }}
-                  transition={{ delay: 0.5, duration: 0.8 }}
-                />
-              </span>
-            </h2>
-
-            <p className="text-white/90 text-xl mb-10 max-w-2xl mx-auto leading-relaxed">
-              Join hundreds of business owners who've gained clarity and accelerated their growth. 
-              Apply now for your diagnostic session.
+            <p className="text-foreground/80 leading-relaxed">
+              We diagnose structural inefficiencies and design systems that improve revenue predictability.
             </p>
-
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
-              <Link to="/apply">
-                <Button size="lg" className="group bg-white text-primary hover:bg-white/90 px-10 h-14 text-base font-semibold shadow-2xl">
-                  <span className="flex items-center gap-2">
-                    Apply for Review 
-                    <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                  </span>
-                </Button>
-              </Link>
-              <Link to="/contact">
-                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10 px-10 h-14 text-base font-semibold">
-                  Talk to Our Team
-                </Button>
-              </Link>
-            </div>
-
-            {/* Trust Indicators */}
-            <div className="mt-12 flex items-center justify-center gap-8 text-white/80 text-sm">
-              <span className="flex items-center gap-2">
-                <Check className="w-4 h-4" /> No obligation
-              </span>
-              <span className="flex items-center gap-2">
-                <Check className="w-4 h-4" /> 100% confidential
-              </span>
-              <span className="flex items-center gap-2">
-                <Check className="w-4 h-4" /> Satisfaction guaranteed
-              </span>
-            </div>
-          </motion.div>
-        </div>
-      </section>
-
-      {/* Social Proof Bar */}
-      <section className="py-8 bg-background border-y border-border">
-        <div className="max-w-7xl mx-auto px-6">
-          <p className="text-center text-sm text-muted-foreground mb-6">Trusted by leading businesses</p>
-          <div className="flex flex-wrap justify-center items-center gap-8 md:gap-12 opacity-50">
-            {[1,2,3,4,5].map((i) => (
-              <div key={i} className="h-8 w-24 bg-foreground/10 rounded animate-pulse" />
-            ))}
           </div>
         </div>
-      </section>
+      </motion.div>
+
+    </div>
+  </div>
+</section>
+
     </Layout>
   );
 };
