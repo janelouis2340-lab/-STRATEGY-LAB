@@ -11,6 +11,8 @@ import Contact from "./pages/Contact";
 import Apply from "./pages/Apply";
 import NotFound from "./pages/NotFound";
 import Faq from "./pages/Faq";
+import Howitworks from "./pages/Howitworks";
+import Applyasafounder from "./pages/Applyasafounder";
 
 const queryClient = new QueryClient();
 
@@ -26,8 +28,10 @@ const App = () => (
           <Route path="/terms" element={<Terms />} />
           <Route path="/pricing" element={<Pricing />} />
           <Route path="/contact" element={<Contact />} />
-          <Route path="/faq" element={<Faq/>} />
+          <Route path="/faq" element={<Faq />} />
           <Route path="/apply" element={<Apply />} />
+          <Route path="/howitworks" element={<Howitworks />} />
+          <Route path="/applyasafounder" element={<Applyasafounder />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>

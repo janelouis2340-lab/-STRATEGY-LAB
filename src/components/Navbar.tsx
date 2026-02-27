@@ -5,10 +5,8 @@ import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const navLinks = [
-
-    { label: "Faq", path: "/faq" },
-    { label: "How It Works", path: "/howitworks" },
-    { label: "Contact Us", path: "/contactus" },
+  { label: "Faq", path: "/faq" },
+  { label: "How It Works", path: "/Howitworks" },
 ];
 
 const Navbar = () => {
@@ -18,6 +16,8 @@ const Navbar = () => {
   return (
     <header className="sticky top-0 z-50 bg-background/80 backdrop-blur-xl border-b border-border/60">
       <div className="max-w-6xl mx-auto px-6 h-18 flex items-center justify-between py-4">
+        
+        {/* Logo */}
         <Link to="/" className="flex items-center gap-3 group">
           <div className="w-9 h-9 rounded-xl bg-primary flex items-center justify-center shadow-lg shadow-primary/20 group-hover:shadow-primary/30 transition-shadow">
             <span className="text-primary-foreground font-bold text-sm">G</span>
@@ -34,17 +34,33 @@ const Navbar = () => {
               key={link.path}
               to={link.path}
               className={`text-sm font-medium transition-colors hover:text-primary ${
-                location.pathname === link.path ? "text-primary" : "text-muted-foreground"
+                location.pathname === link.path
+                  ? "text-primary"
+                  : "text-muted-foreground"
               }`}
             >
               {link.label}
             </Link>
           ))}
-          <Link to="/apply">
-            <Button size="sm" className="font-semibold px-6 shadow-lg shadow-primary/20">
-              Apply for Review
-            </Button>
-          </Link>
+
+          {/* CTA Buttons */}
+          <div className="flex items-center gap-3">
+            <Link to="/apply">
+              <Button size="sm" className="font-semibold px-6 shadow-lg shadow-primary/20">
+                Apply as a Business
+              </Button>
+            </Link>
+
+            <Link to="/applyasafounder">
+              <Button
+                size="sm"
+                variant="outline"
+                className="font-semibold px-6 border-primary text-primary hover:bg-primary/5"
+              >
+                Apply as a Founder
+              </Button>
+            </Link>
+          </div>
         </nav>
 
         {/* Mobile toggle */}
@@ -63,21 +79,38 @@ const Navbar = () => {
             className="md:hidden overflow-hidden border-t border-border/60 bg-background"
           >
             <div className="px-6 py-4 space-y-3">
+
               {navLinks.map((link) => (
                 <Link
                   key={link.path}
                   to={link.path}
                   onClick={() => setOpen(false)}
                   className={`block text-sm font-medium py-2 ${
-                    location.pathname === link.path ? "text-primary" : "text-muted-foreground"
+                    location.pathname === link.path
+                      ? "text-primary"
+                      : "text-muted-foreground"
                   }`}
                 >
                   {link.label}
                 </Link>
               ))}
+
+              {/* Mobile CTA Buttons */}
               <Link to="/apply" onClick={() => setOpen(false)}>
-                <Button className="w-full font-semibold mt-2">Apply for Review</Button>
+                <Button className="w-full font-semibold mt-2">
+                  Apply as a Business
+                </Button>
               </Link>
+
+              <Link to="/applyasafounder" onClick={() => setOpen(false)}>
+                <Button
+                  variant="outline"
+                  className="w-full font-semibold mt-2 border-primary text-primary hover:bg-primary/5"
+                >
+                  Apply as a Founder
+                </Button>
+              </Link>
+
             </div>
           </motion.div>
         )}

@@ -4,10 +4,10 @@ import { Mail, MapPin, ArrowUpRight } from "lucide-react";
 const footerLinks = {
   company: [
     { label: "Faq", path: "/faq" },
-    { label: "How it Works", path: "/howitworks" },
+   
   ],
   legal: [
-    { label: "Contact Us", path: "/contact" },
+ { label: "How it Works", path: "/howitworks" },
   ],
   actions: [
     { label: "Apply for Review", path: "/apply" },
@@ -49,7 +49,7 @@ const Footer = () => {
 
           {/* Legal */}
           <div>
-            <h4 className="text-xs font-semibold tracking-widest uppercase text-hero-muted mb-4" style={{ fontFamily: 'Inter, sans-serif' }}>Contact</h4>
+            <h4 className="text-xs font-semibold tracking-widest uppercase text-hero-muted mb-4" style={{ fontFamily: 'Inter, sans-serif' }}>Know The Process</h4>
             <ul className="space-y-3">
               {footerLinks.legal.map((link) => (
                 <li key={link.path}>
@@ -67,12 +67,9 @@ const Footer = () => {
             <ul className="space-y-3">
               <li className="flex items-center gap-2 text-sm text-hero-foreground/80">
                 <Mail className="w-4 h-4 text-gold" />
-                hello@strategylab.com
+                support@growthclaritylabs.com
               </li>
-              <li className="flex items-center gap-2 text-sm text-hero-foreground/80">
-                <MapPin className="w-4 h-4 text-gold" />
-                Remote — Worldwide
-              </li>
+         
               <li className="mt-4">
                 <Link to="/apply" className="inline-flex items-center gap-1.5 text-sm font-semibold text-gold hover:underline">
                   Apply for Review <ArrowUpRight className="w-3.5 h-3.5" />
@@ -85,12 +82,9 @@ const Footer = () => {
         {/* Bottom bar */}
         <div className="border-t border-hero-foreground/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-xs text-hero-muted">
-            © {new Date().getFullYear()} <span className="font-semibold text-hero-foreground">STRATEGY LAB</span> — Focused on Business Growth
+            © {new Date().getFullYear()} <span className="font-semibold text-hero-foreground"> Growth Clarity Labs</span> — Focused on Business Growth
           </p>
-          <div className="flex items-center gap-6">
-            <Link to="/terms" className="text-xs text-hero-muted hover:text-hero-foreground transition-colors">Terms</Link>
-            <Link to="/contact" className="text-xs text-hero-muted hover:text-hero-foreground transition-colors">Contact</Link>
-          </div>
+     
         </div>
       </div>
     </footer>
